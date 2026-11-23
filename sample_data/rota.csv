@@ -1,0 +1,29 @@
+Start,End,Team,Primary,Secondary
+2026-12-18,2026-12-20,Infrastructure,Ana Torres,Luis Prieto
+2026-12-21,2026-12-24,Infrastructure,Jorge Ruiz,Ana Torres
+2026-12-25,2026-12-29,Infrastructure,Jorge Ruiz,Luis Prieto
+2026-12-30,2026-12-31,Infrastructure,Luis Prieto,Ana Torres
+2027-01-01,2027-01-01,Infrastructure,Jorge Ruiz,Ana Torres
+2027-01-02,2027-01-06,Infrastructure,Ana Torres,Luis Prieto
+2026-12-18,2026-12-21,Network,Elena Vidal,Pablo Serrano
+2026-12-22,2026-12-25,Network,Pablo Serrano,Irene Molina
+2026-12-26,2026-12-27,Network,,Irene Molina
+2026-12-28,2026-12-31,Network,Irene Molina,Elena Vidal
+2027-01-01,2027-01-03,Network,Elena Vidal,Irene Molina
+2027-01-04,2027-01-06,Network,Irene Molina,Alberto Cano
+2026-12-18,2026-12-21,Identity,Sergio Navas,Lucía Ramos
+2026-12-22,2026-12-24,Identity,Lucía Ramos,Marta Gil
+2026-12-25,2026-12-28,Identity,Marta Gil,Sergio Navas
+2026-12-29,2027-01-01,Identity,Sergio Navas,Lucía Ramos
+2027-01-02,2027-01-06,Identity,Lucía Ramos,Sergio Navas
+2026-12-18,2026-12-21,Database,Carlos Pena,Nuria Calvo
+2026-12-22,2026-12-25,Database,Diego Ortega,Nuria Calvo
+2026-12-26,2026-12-29,Database,Nuria Calvo,Carlos Pena
+2026-12-30,2027-01-02,Database,Carlos Pena,
+2027-01-03,2027-01-06,Database,Nuria Calvo,Diego Ortega
+2026-12-18,2026-12-21,Applications,Raquel Soto,Hugo Marín
+2026-12-22,2026-12-25,Applications,Hugo Marín,Paula Ferrer
+2026-12-26,2026-12-29,Applications,Paula Ferrer,Raquel Soto
+2026-12-30,2027-01-01,Applications,Raquel Soto,Hugo Marín
+2027-01-02,2027-01-02,Applications,Hugo Marín,Hugo Marín
+2027-01-03,2027-01-06,Applications,Paula Ferrer,Raquel Soto

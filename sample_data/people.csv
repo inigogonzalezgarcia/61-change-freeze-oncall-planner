@@ -1,0 +1,19 @@
+Person,Team,Role,PhoneOnFile,RemoteAccessTested,Approver
+Jorge Ruiz,Infrastructure,Systems engineer,yes,2026-11-12,no
+Ana Torres,Infrastructure,Systems engineer,yes,2026-10-28,no
+Luis Prieto,Infrastructure,Systems engineer,yes,2026-11-03,no
+Elena Vidal,Network,Network engineer,yes,2026-11-05,no
+Pablo Serrano,Network,Network engineer,no,2026-10-21,no
+Irene Molina,Network,Network engineer,yes,2026-06-10,no
+Marta Gil,Identity,Identity engineer,yes,2026-11-18,no
+Sergio Navas,Identity,Identity engineer,yes,2026-10-30,no
+Lucía Ramos,Identity,Identity engineer,yes,2026-11-09,no
+Carlos Pena,Database,Database administrator,yes,2026-10-14,no
+Nuria Calvo,Database,Database administrator,yes,2026-11-02,no
+Diego Ortega,Database,Database administrator,yes,2026-05-22,no
+Raquel Soto,Applications,Application support,yes,2026-11-16,no
+Hugo Marín,Applications,Application support,yes,,no
+Paula Ferrer,Applications,Application support,no,2026-10-26,no
+Teresa Lago,Management,Head of IT Operations,yes,2026-11-10,yes
+Andrés Vega,Management,Infrastructure manager,yes,2026-11-10,yes
+Sofía Rey,Management,Change manager,yes,2026-11-10,yes

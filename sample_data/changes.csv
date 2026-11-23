@@ -1,0 +1,12 @@
+Change,Title,Service,Planned,Status,Exception,Risk
+CHG-4448,"Hypervisor host firmware, cluster B",Virtual platform,2026-12-03 21:00,Approved,no,medium
+CHG-4452,"SQL Server cumulative update, payments cluster",SQL Server clusters,2026-12-09 22:00,Awaiting CAB,no,high
+CHG-4455,Entra Connect upgrade,Active Directory and Entra ID,2026-12-10 19:00,Approved,no,medium
+CHG-4457,Backup retention for year-end copies,Backup,2026-12-15 20:00,Draft,no,low
+CHG-4458,Core banking quarterly patch,Core banking,2026-12-17 21:00,Approved,no,high
+CHG-4461,DNS forwarders for the new data centre,Name resolution,2026-12-11 20:00,Approved,no,medium
+CHG-4463,"Firewall rule clean-up, internet edge",Network and VPN,2026-12-21 20:00,Approved,no,medium
+CHG-4466,Intranet holiday banner and theme,Intranet,2026-12-28 10:00,Draft,no,low
+CHG-4470,Payments gateway certificate renewal,Payments gateway,2026-12-29 07:00,Approved,yes,high
+CHG-4472,Core banking year-end close job,Core banking,2026-12-31 20:00,Approved,yes,high
+CHG-4476,"Laptop refresh, second wave",,2027-01-11 09:00,Draft,no,low
